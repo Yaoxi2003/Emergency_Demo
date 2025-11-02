@@ -1,0 +1,656 @@
+{
+  "nodes": [
+    {
+      "id": "src/screens/HomeDesktop/HomeDesktop.tsx",
+      "label": "HomeDesktop",
+      "routes": [
+        "/*",
+        "/home-u8226-desktop"
+      ],
+      "dataModelId": "1:204",
+      "isRoot": true
+    },
+    {
+      "id": "src/screens/Audio/Audio.tsx",
+      "label": "Audio",
+      "routes": [
+        "/audio"
+      ],
+      "dataModelId": "1:4327"
+    },
+    {
+      "id": "src/screens/AiAssistantDesktop/AiAssistantDesktop.tsx",
+      "label": "AiAssistantDesktop",
+      "routes": [
+        "/ai-assistant-u8226-desktop"
+      ],
+      "dataModelId": "1:497"
+    },
+    {
+      "id": "src/screens/OnlineCheckIn/OnlineCheckIn.tsx",
+      "label": "OnlineCheckIn",
+      "routes": [
+        "/online-checku45in-u8226-desktop"
+      ],
+      "dataModelId": "1:412"
+    },
+    {
+      "id": "src/screens/CheckInForm/CheckInForm.tsx",
+      "label": "CheckInForm",
+      "routes": [
+        "/checku45in-form"
+      ],
+      "dataModelId": "1:4223"
+    },
+    {
+      "id": "src/screens/ProcessTracking/ProcessTracking.tsx",
+      "label": "ProcessTracking",
+      "routes": [
+        "/processu45tracking"
+      ],
+      "dataModelId": "1:4106"
+    },
+    {
+      "id": "src/screens/SelfServiceKit/SelfServiceKit.tsx",
+      "label": "SelfServiceKit",
+      "routes": [
+        "/selfu45service-kit-u8226-desktop"
+      ],
+      "dataModelId": "1:2525"
+    }
+  ],
+  "edges": [
+    {
+      "id": "src\\screens\\HomeDesktop\\sections\\NavbarSubsection\\NavbarSubsection.tsx:139:8-to-src\\screens\\ProcessTracking\\ProcessTracking.tsx",
+      "source": "src\\screens\\HomeDesktop\\HomeDesktop.tsx",
+      "target": "src\\screens\\ProcessTracking\\ProcessTracking.tsx",
+      "data": {
+        "viaRoute": "/processu45tracking",
+        "trigger": {
+          "element": "<Link to=\"/processu45tracking\" aria-label=\"User profile\">\n          <Avatar className=\"h-9 w-9\">\n            <AvatarFallback className=\"bg-[#4a90e2] text-white\">{initial}</AvatarFallback>\n          </Avatar>\n        </Link>",
+          "line": 139,
+          "endLine": 143,
+          "column": 8,
+          "endColumn": 15,
+          "sourceFile": "src\\screens\\HomeDesktop\\sections\\NavbarSubsection\\NavbarSubsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\HomeDesktop\\sections\\NavbarSubsection\\NavbarSubsection.tsx:162:8-to-src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "source": "src\\screens\\HomeDesktop\\HomeDesktop.tsx",
+      "target": "src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "data": {
+        "viaRoute": "/checku45in-form",
+        "trigger": {
+          "element": "<Link to=\"/checku45in-form\">Sign up</Link>",
+          "line": 162,
+          "endLine": 162,
+          "column": 8,
+          "endColumn": 50,
+          "sourceFile": "src\\screens\\HomeDesktop\\sections\\NavbarSubsection\\NavbarSubsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\HomeDesktop\\sections\\NavbarSubsection\\NavbarSubsection.tsx:165:8-to-src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "source": "src\\screens\\HomeDesktop\\HomeDesktop.tsx",
+      "target": "src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "data": {
+        "viaRoute": "/checku45in-form",
+        "trigger": {
+          "element": "<Link to=\"/checku45in-form\">Login</Link>",
+          "line": 165,
+          "endLine": 165,
+          "column": 8,
+          "endColumn": 48,
+          "sourceFile": "src\\screens\\HomeDesktop\\sections\\NavbarSubsection\\NavbarSubsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\HomeDesktop\\sections\\HeaderSubsection\\HeaderSubsection.tsx:24:14-to-src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "source": "src\\screens\\HomeDesktop\\HomeDesktop.tsx",
+      "target": "src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "data": {
+        "viaRoute": "/checku45in-form",
+        "trigger": {
+          "element": "<Link to=\"/checku45in-form\">\n                <span className=\"font-text-regular-medium font-[number:var(--text-regular-medium-font-weight)] text-white text-[length:var(--text-regular-medium-font-size)] tracking-[var(--text-regular-medium-letter-spacing)] leading-[var(--text-regular-medium-line-height)] [font-style:var(--text-regular-medium-font-style)]\">\n                  Check-in\n                </span>\n              </Link>",
+          "line": 24,
+          "endLine": 28,
+          "column": 14,
+          "endColumn": 21,
+          "sourceFile": "src\\screens\\HomeDesktop\\sections\\HeaderSubsection\\HeaderSubsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\HomeDesktop\\sections\\LayoutSubsection\\LayoutSubsection.tsx:32:16-to-src\\screens\\AiAssistantDesktop\\AiAssistantDesktop.tsx",
+      "source": "src\\screens\\HomeDesktop\\HomeDesktop.tsx",
+      "target": "src\\screens\\AiAssistantDesktop\\AiAssistantDesktop.tsx",
+      "data": {
+        "viaRoute": "/ai-assistant-u8226-desktop",
+        "trigger": {
+          "element": "<Link to=\"/ai-assistant-u8226-desktop\">Talk now</Link>",
+          "line": 32,
+          "endLine": 32,
+          "column": 16,
+          "endColumn": 70,
+          "sourceFile": "src\\screens\\HomeDesktop\\sections\\LayoutSubsection\\LayoutSubsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\HomeDesktop\\sections\\LayoutSubsection\\LayoutSubsection.tsx:40:16-to-src\\screens\\AiAssistantDesktop\\AiAssistantDesktop.tsx",
+      "source": "src\\screens\\HomeDesktop\\HomeDesktop.tsx",
+      "target": "src\\screens\\AiAssistantDesktop\\AiAssistantDesktop.tsx",
+      "data": {
+        "viaRoute": "/ai-assistant-u8226-desktop",
+        "trigger": {
+          "element": "<Link to=\"/ai-assistant-u8226-desktop\">\n                  Explore\n                  <ChevronRightIcon className=\"w-6 h-6\" />\n                </Link>",
+          "line": 40,
+          "endLine": 43,
+          "column": 16,
+          "endColumn": 23,
+          "sourceFile": "src\\screens\\HomeDesktop\\sections\\LayoutSubsection\\LayoutSubsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\HomeDesktop\\sections\\ContainerWrapperSubsection\\ContainerWrapperSubsection.tsx:38:16-to-src\\screens\\ProcessTracking\\ProcessTracking.tsx",
+      "source": "src\\screens\\HomeDesktop\\HomeDesktop.tsx",
+      "target": "src\\screens\\ProcessTracking\\ProcessTracking.tsx",
+      "data": {
+        "viaRoute": "/processu45tracking",
+        "trigger": {
+          "element": "<Link to=\"/processu45tracking\">Track status</Link>",
+          "line": 38,
+          "endLine": 38,
+          "column": 16,
+          "endColumn": 66,
+          "sourceFile": "src\\screens\\HomeDesktop\\sections\\ContainerWrapperSubsection\\ContainerWrapperSubsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\HomeDesktop\\sections\\ContainerWrapperSubsection\\ContainerWrapperSubsection.tsx:46:16-to-src\\screens\\ProcessTracking\\ProcessTracking.tsx",
+      "source": "src\\screens\\HomeDesktop\\HomeDesktop.tsx",
+      "target": "src\\screens\\ProcessTracking\\ProcessTracking.tsx",
+      "data": {
+        "viaRoute": "/processu45tracking",
+        "trigger": {
+          "element": "<Link to=\"/processu45tracking\" className=\"inline-flex items-center gap-2\">\n                  Details\n                  <ChevronRightIcon className=\"w-6 h-6\" />\n                </Link>",
+          "line": 46,
+          "endLine": 49,
+          "column": 16,
+          "endColumn": 23,
+          "sourceFile": "src\\screens\\HomeDesktop\\sections\\ContainerWrapperSubsection\\ContainerWrapperSubsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\HomeDesktop\\sections\\LayoutWrapperSubsection\\LayoutWrapperSubsection.tsx:37:16-to-src\\screens\\SelfServiceKit\\SelfServiceKit.tsx",
+      "source": "src\\screens\\HomeDesktop\\HomeDesktop.tsx",
+      "target": "src\\screens\\SelfServiceKit\\SelfServiceKit.tsx",
+      "data": {
+        "viaRoute": "/selfu45service-kit-u8226-desktop",
+        "trigger": {
+          "element": "<Link to=\"/selfu45service-kit-u8226-desktop\">\n                  <span className=\"font-text-regular-medium font-[number:var(--text-regular-medium-font-weight)] text-[#0c0a01] text-[length:var(--text-regular-medium-font-size)] tracking-[var(--text-regular-medium-letter-spacing)] leading-[var(--text-regular-medium-line-height)] [font-style:var(--text-regular-medium-font-style)]\">\n                    Get treatment\n                  </span>\n                </Link>",
+          "line": 37,
+          "endLine": 41,
+          "column": 16,
+          "endColumn": 23,
+          "sourceFile": "src\\screens\\HomeDesktop\\sections\\LayoutWrapperSubsection\\LayoutWrapperSubsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\HomeDesktop\\sections\\LayoutWrapperSubsection\\LayoutWrapperSubsection.tsx:49:16-to-src\\screens\\SelfServiceKit\\SelfServiceKit.tsx",
+      "source": "src\\screens\\HomeDesktop\\HomeDesktop.tsx",
+      "target": "src\\screens\\SelfServiceKit\\SelfServiceKit.tsx",
+      "data": {
+        "viaRoute": "/selfu45service-kit-u8226-desktop",
+        "trigger": {
+          "element": "<Link to=\"/selfu45service-kit-u8226-desktop\">\n                  <span className=\"font-text-regular-medium font-[number:var(--text-regular-medium-font-weight)] text-[#0c0a01] text-[length:var(--text-regular-medium-font-size)] tracking-[var(--text-regular-medium-letter-spacing)] leading-[var(--text-regular-medium-line-height)] [font-style:var(--text-regular-medium-font-style)]\">\n                    Learn more\n                  </span>\n                  <ChevronRightIcon className=\"w-6 h-6 ml-2\" />\n                </Link>",
+          "line": 49,
+          "endLine": 54,
+          "column": 16,
+          "endColumn": 23,
+          "sourceFile": "src\\screens\\HomeDesktop\\sections\\LayoutWrapperSubsection\\LayoutWrapperSubsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\HomeDesktop\\sections\\DivWrapperSubsection\\DivWrapperSubsection.tsx:89:12-to-src\\screens\\SelfServiceKit\\SelfServiceKit.tsx",
+      "source": "src\\screens\\HomeDesktop\\HomeDesktop.tsx",
+      "target": "src\\screens\\SelfServiceKit\\SelfServiceKit.tsx",
+      "data": {
+        "viaRoute": "/selfu45service-kit-u8226-desktop",
+        "trigger": {
+          "element": "<Link to=\"/selfu45service-kit-u8226-desktop\">\n              <span className=\"font-text-regular-medium font-[number:var(--text-regular-medium-font-weight)] text-[#0c0a01] text-[length:var(--text-regular-medium-font-size)] tracking-[var(--text-regular-medium-letter-spacing)] leading-[var(--text-regular-medium-line-height)] [font-style:var(--text-regular-medium-font-style)]\">\n                Learn more\n              </span>\n            </Link>",
+          "line": 89,
+          "endLine": 93,
+          "column": 12,
+          "endColumn": 19,
+          "sourceFile": "src\\screens\\HomeDesktop\\sections\\DivWrapperSubsection\\DivWrapperSubsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\HomeDesktop\\sections\\CtaSubsection\\CtaSubsection.tsx:24:16-to-src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "source": "src\\screens\\HomeDesktop\\HomeDesktop.tsx",
+      "target": "src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "data": {
+        "viaRoute": "/checku45in-form",
+        "trigger": {
+          "element": "<Link to=\"/checku45in-form\">Check-in</Link>",
+          "line": 24,
+          "endLine": 24,
+          "column": 16,
+          "endColumn": 59,
+          "sourceFile": "src\\screens\\HomeDesktop\\sections\\CtaSubsection\\CtaSubsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\HomeDesktop\\sections\\CtaSubsection\\CtaSubsection.tsx:32:16-to-src\\screens\\SelfServiceKit\\SelfServiceKit.tsx",
+      "source": "src\\screens\\HomeDesktop\\HomeDesktop.tsx",
+      "target": "src\\screens\\SelfServiceKit\\SelfServiceKit.tsx",
+      "data": {
+        "viaRoute": "/selfu45service-kit-u8226-desktop",
+        "trigger": {
+          "element": "<Link to=\"/selfu45service-kit-u8226-desktop\">Learn more</Link>",
+          "line": 32,
+          "endLine": 32,
+          "column": 16,
+          "endColumn": 78,
+          "sourceFile": "src\\screens\\HomeDesktop\\sections\\CtaSubsection\\CtaSubsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\components\\FloatingAudioButton.tsx:7:4-to-src\\screens\\Audio\\Audio.tsx",
+      "source": "src\\screens\\HomeDesktop\\HomeDesktop.tsx",
+      "target": "src\\screens\\Audio\\Audio.tsx",
+      "data": {
+        "viaRoute": "/audio",
+        "trigger": {
+          "element": "<Link\n      to=\"/audio\"\n      aria-label=\"Open audio assistance\"\n      className=\"fixed bottom-6 right-6 w-14 h-14 rounded-full bg-[#4a90e2] text-white shadow-lg flex items-center justify-center transition-transform hover:scale-105 hover:bg-[#3a7bc8]\"\n    >\n      <HeadphonesIcon className=\"w-6 h-6\" />\n    </Link>",
+          "line": 7,
+          "endLine": 13,
+          "column": 4,
+          "endColumn": 11,
+          "sourceFile": "src\\components\\FloatingAudioButton.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\AiAssistantDesktop\\AiAssistantDesktop.tsx:326:8-to-src\\screens\\ProcessTracking\\ProcessTracking.tsx",
+      "source": "src\\screens\\AiAssistantDesktop\\AiAssistantDesktop.tsx",
+      "target": "src\\screens\\ProcessTracking\\ProcessTracking.tsx",
+      "data": {
+        "viaRoute": "/processu45tracking",
+        "trigger": {
+          "element": "<Link to=\"/processu45tracking\" aria-label=\"User profile\">\n          <Avatar className=\"h-9 w-9\">\n            <AvatarFallback className=\"bg-[#4a90e2] text-white\">{initial}</AvatarFallback>\n          </Avatar>\n        </Link>",
+          "line": 326,
+          "endLine": 330,
+          "column": 8,
+          "endColumn": 15,
+          "sourceFile": "src\\screens\\AiAssistantDesktop\\AiAssistantDesktop.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\AiAssistantDesktop\\AiAssistantDesktop.tsx:345:8-to-src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "source": "src\\screens\\AiAssistantDesktop\\AiAssistantDesktop.tsx",
+      "target": "src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "data": {
+        "viaRoute": "/checku45in-form",
+        "trigger": {
+          "element": "<Link to=\"/checku45in-form\">\n          <span className=\"font-text-regular-medium\">Sign up</span>\n        </Link>",
+          "line": 345,
+          "endLine": 347,
+          "column": 8,
+          "endColumn": 15,
+          "sourceFile": "src\\screens\\AiAssistantDesktop\\AiAssistantDesktop.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\AiAssistantDesktop\\AiAssistantDesktop.tsx:350:8-to-src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "source": "src\\screens\\AiAssistantDesktop\\AiAssistantDesktop.tsx",
+      "target": "src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "data": {
+        "viaRoute": "/checku45in-form",
+        "trigger": {
+          "element": "<Link to=\"/checku45in-form\">\n          <span className=\"font-text-regular-medium text-white\">Login</span>\n        </Link>",
+          "line": 350,
+          "endLine": 352,
+          "column": 8,
+          "endColumn": 15,
+          "sourceFile": "src\\screens\\AiAssistantDesktop\\AiAssistantDesktop.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\components\\FloatingAudioButton.tsx:7:4-to-src\\screens\\Audio\\Audio.tsx",
+      "source": "src\\screens\\HomeDesktop\\HomeDesktop.tsx",
+      "target": "src\\screens\\Audio\\Audio.tsx",
+      "data": {
+        "viaRoute": "/audio",
+        "trigger": {
+          "element": "<Link\n      to=\"/audio\"\n      aria-label=\"Open audio assistance\"\n      className=\"fixed bottom-6 right-6 w-14 h-14 rounded-full bg-[#4a90e2] text-white shadow-lg flex items-center justify-center transition-transform hover:scale-105 hover:bg-[#3a7bc8]\"\n    >\n      <HeadphonesIcon className=\"w-6 h-6\" />\n    </Link>",
+          "line": 7,
+          "endLine": 13,
+          "column": 4,
+          "endColumn": 11,
+          "sourceFile": "src\\components\\FloatingAudioButton.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\OnlineCheckIn\\sections\\HeaderWrapperSubsection\\HeaderWrapperSubsection.tsx:110:8-to-src\\screens\\ProcessTracking\\ProcessTracking.tsx",
+      "source": "src\\screens\\OnlineCheckIn\\OnlineCheckIn.tsx",
+      "target": "src\\screens\\ProcessTracking\\ProcessTracking.tsx",
+      "data": {
+        "viaRoute": "/processu45tracking",
+        "trigger": {
+          "element": "<Link to=\"/processu45tracking\" aria-label=\"User profile\">\n          <Avatar className=\"h-9 w-9\">\n            <AvatarFallback className=\"bg-[#4a90e2] text-white\">{initial}</AvatarFallback>\n          </Avatar>\n        </Link>",
+          "line": 110,
+          "endLine": 114,
+          "column": 8,
+          "endColumn": 15,
+          "sourceFile": "src\\screens\\OnlineCheckIn\\sections\\HeaderWrapperSubsection\\HeaderWrapperSubsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\OnlineCheckIn\\sections\\HeaderWrapperSubsection\\HeaderWrapperSubsection.tsx:133:8-to-src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "source": "src\\screens\\OnlineCheckIn\\OnlineCheckIn.tsx",
+      "target": "src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "data": {
+        "viaRoute": "/checku45in-form",
+        "trigger": {
+          "element": "<Link to=\"/checku45in-form\">Sign up</Link>",
+          "line": 133,
+          "endLine": 133,
+          "column": 8,
+          "endColumn": 50,
+          "sourceFile": "src\\screens\\OnlineCheckIn\\sections\\HeaderWrapperSubsection\\HeaderWrapperSubsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\OnlineCheckIn\\sections\\HeaderWrapperSubsection\\HeaderWrapperSubsection.tsx:136:8-to-src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "source": "src\\screens\\OnlineCheckIn\\OnlineCheckIn.tsx",
+      "target": "src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "data": {
+        "viaRoute": "/checku45in-form",
+        "trigger": {
+          "element": "<Link to=\"/checku45in-form\">Login</Link>",
+          "line": 136,
+          "endLine": 136,
+          "column": 8,
+          "endColumn": 48,
+          "sourceFile": "src\\screens\\OnlineCheckIn\\sections\\HeaderWrapperSubsection\\HeaderWrapperSubsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\OnlineCheckIn\\sections\\ContactSubsection\\ContactSubsection.tsx:72:20-to-src\\screens\\AiAssistantDesktop\\AiAssistantDesktop.tsx",
+      "source": "src\\screens\\OnlineCheckIn\\OnlineCheckIn.tsx",
+      "target": "src\\screens\\AiAssistantDesktop\\AiAssistantDesktop.tsx",
+      "data": {
+        "viaRoute": "/ai-assistant-u8226-desktop",
+        "trigger": {
+          "element": "<Link to=\"/ai-assistant-u8226-desktop\">Learn more</Link>",
+          "line": 72,
+          "endLine": 72,
+          "column": 20,
+          "endColumn": 76,
+          "sourceFile": "src\\screens\\OnlineCheckIn\\sections\\ContactSubsection\\ContactSubsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\components\\FloatingAudioButton.tsx:7:4-to-src\\screens\\Audio\\Audio.tsx",
+      "source": "src\\screens\\HomeDesktop\\HomeDesktop.tsx",
+      "target": "src\\screens\\Audio\\Audio.tsx",
+      "data": {
+        "viaRoute": "/audio",
+        "trigger": {
+          "element": "<Link\n      to=\"/audio\"\n      aria-label=\"Open audio assistance\"\n      className=\"fixed bottom-6 right-6 w-14 h-14 rounded-full bg-[#4a90e2] text-white shadow-lg flex items-center justify-center transition-transform hover:scale-105 hover:bg-[#3a7bc8]\"\n    >\n      <HeadphonesIcon className=\"w-6 h-6\" />\n    </Link>",
+          "line": 7,
+          "endLine": 13,
+          "column": 4,
+          "endColumn": 11,
+          "sourceFile": "src\\components\\FloatingAudioButton.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\CheckInForm\\CheckInForm.tsx:13:8-to-src\\screens\\OnlineCheckIn\\OnlineCheckIn.tsx",
+      "source": "src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "target": "src\\screens\\OnlineCheckIn\\OnlineCheckIn.tsx",
+      "data": {
+        "viaRoute": "/online-checku45in-u8226-desktop",
+        "trigger": {
+          "element": "navigate(\"/online-checku45in-u8226-desktop\", { replace: true })",
+          "line": 13,
+          "endLine": 13,
+          "column": 8,
+          "endColumn": 71,
+          "sourceFile": "src\\screens\\CheckInForm\\CheckInForm.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\CheckInForm\\sections\\NavbarWrapperSubsection\\NavbarWrapperSubsection.tsx:132:8-to-src\\screens\\ProcessTracking\\ProcessTracking.tsx",
+      "source": "src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "target": "src\\screens\\ProcessTracking\\ProcessTracking.tsx",
+      "data": {
+        "viaRoute": "/processu45tracking",
+        "trigger": {
+          "element": "<Link to=\"/processu45tracking\" aria-label=\"User profile\">\n          <Avatar className=\"h-9 w-9\">\n            <AvatarFallback className=\"bg-[#4a90e2] text-white\">{initial}</AvatarFallback>\n          </Avatar>\n        </Link>",
+          "line": 132,
+          "endLine": 136,
+          "column": 8,
+          "endColumn": 15,
+          "sourceFile": "src\\screens\\CheckInForm\\sections\\NavbarWrapperSubsection\\NavbarWrapperSubsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\CheckInForm\\sections\\NavbarWrapperSubsection\\NavbarWrapperSubsection.tsx:155:8-to-src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "source": "src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "target": "src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "data": {
+        "viaRoute": "/checku45in-form",
+        "trigger": {
+          "element": "<Link to=\"/checku45in-form\">Sign up</Link>",
+          "line": 155,
+          "endLine": 155,
+          "column": 8,
+          "endColumn": 50,
+          "sourceFile": "src\\screens\\CheckInForm\\sections\\NavbarWrapperSubsection\\NavbarWrapperSubsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\CheckInForm\\sections\\NavbarWrapperSubsection\\NavbarWrapperSubsection.tsx:158:8-to-src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "source": "src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "target": "src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "data": {
+        "viaRoute": "/checku45in-form",
+        "trigger": {
+          "element": "<Link to=\"/checku45in-form\">Login</Link>",
+          "line": 158,
+          "endLine": 158,
+          "column": 8,
+          "endColumn": 48,
+          "sourceFile": "src\\screens\\CheckInForm\\sections\\NavbarWrapperSubsection\\NavbarWrapperSubsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\CheckInForm\\sections\\FormSubsection\\FormSubsection.tsx:42:4-to-src\\screens\\OnlineCheckIn\\OnlineCheckIn.tsx",
+      "source": "src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "target": "src\\screens\\OnlineCheckIn\\OnlineCheckIn.tsx",
+      "data": {
+        "viaRoute": "/online-checku45in-u8226-desktop",
+        "trigger": {
+          "element": "navigate(\"/online-checku45in-u8226-desktop\")",
+          "line": 42,
+          "endLine": 42,
+          "column": 4,
+          "endColumn": 48,
+          "sourceFile": "src\\screens\\CheckInForm\\sections\\FormSubsection\\FormSubsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\components\\FloatingAudioButton.tsx:7:4-to-src\\screens\\Audio\\Audio.tsx",
+      "source": "src\\screens\\HomeDesktop\\HomeDesktop.tsx",
+      "target": "src\\screens\\Audio\\Audio.tsx",
+      "data": {
+        "viaRoute": "/audio",
+        "trigger": {
+          "element": "<Link\n      to=\"/audio\"\n      aria-label=\"Open audio assistance\"\n      className=\"fixed bottom-6 right-6 w-14 h-14 rounded-full bg-[#4a90e2] text-white shadow-lg flex items-center justify-center transition-transform hover:scale-105 hover:bg-[#3a7bc8]\"\n    >\n      <HeadphonesIcon className=\"w-6 h-6\" />\n    </Link>",
+          "line": 7,
+          "endLine": 13,
+          "column": 4,
+          "endColumn": 11,
+          "sourceFile": "src\\components\\FloatingAudioButton.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\ProcessTracking\\sections\\Navbar1Subsection\\Navbar1Subsection.tsx:130:8-to-src\\screens\\ProcessTracking\\ProcessTracking.tsx",
+      "source": "src\\screens\\ProcessTracking\\ProcessTracking.tsx",
+      "target": "src\\screens\\ProcessTracking\\ProcessTracking.tsx",
+      "data": {
+        "viaRoute": "/processu45tracking",
+        "trigger": {
+          "element": "<Link to=\"/processu45tracking\" aria-label=\"User profile\">\n          <Avatar className=\"h-9 w-9\">\n            <AvatarFallback className=\"bg-[#4a90e2] text-white\">{initial}</AvatarFallback>\n          </Avatar>\n        </Link>",
+          "line": 130,
+          "endLine": 134,
+          "column": 8,
+          "endColumn": 15,
+          "sourceFile": "src\\screens\\ProcessTracking\\sections\\Navbar1Subsection\\Navbar1Subsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\ProcessTracking\\sections\\Navbar1Subsection\\Navbar1Subsection.tsx:153:8-to-src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "source": "src\\screens\\ProcessTracking\\ProcessTracking.tsx",
+      "target": "src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "data": {
+        "viaRoute": "/checku45in-form",
+        "trigger": {
+          "element": "<Link to=\"/checku45in-form\">Sign up</Link>",
+          "line": 153,
+          "endLine": 153,
+          "column": 8,
+          "endColumn": 50,
+          "sourceFile": "src\\screens\\ProcessTracking\\sections\\Navbar1Subsection\\Navbar1Subsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\ProcessTracking\\sections\\Navbar1Subsection\\Navbar1Subsection.tsx:156:8-to-src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "source": "src\\screens\\ProcessTracking\\ProcessTracking.tsx",
+      "target": "src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "data": {
+        "viaRoute": "/checku45in-form",
+        "trigger": {
+          "element": "<Link to=\"/checku45in-form\">Login</Link>",
+          "line": 156,
+          "endLine": 156,
+          "column": 8,
+          "endColumn": 48,
+          "sourceFile": "src\\screens\\ProcessTracking\\sections\\Navbar1Subsection\\Navbar1Subsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\components\\FloatingAudioButton.tsx:7:4-to-src\\screens\\Audio\\Audio.tsx",
+      "source": "src\\screens\\HomeDesktop\\HomeDesktop.tsx",
+      "target": "src\\screens\\Audio\\Audio.tsx",
+      "data": {
+        "viaRoute": "/audio",
+        "trigger": {
+          "element": "<Link\n      to=\"/audio\"\n      aria-label=\"Open audio assistance\"\n      className=\"fixed bottom-6 right-6 w-14 h-14 rounded-full bg-[#4a90e2] text-white shadow-lg flex items-center justify-center transition-transform hover:scale-105 hover:bg-[#3a7bc8]\"\n    >\n      <HeadphonesIcon className=\"w-6 h-6\" />\n    </Link>",
+          "line": 7,
+          "endLine": 13,
+          "column": 4,
+          "endColumn": 11,
+          "sourceFile": "src\\components\\FloatingAudioButton.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\SelfServiceKit\\sections\\Navbar2Subsection\\Navbar2Subsection.tsx:131:8-to-src\\screens\\ProcessTracking\\ProcessTracking.tsx",
+      "source": "src\\screens\\SelfServiceKit\\SelfServiceKit.tsx",
+      "target": "src\\screens\\ProcessTracking\\ProcessTracking.tsx",
+      "data": {
+        "viaRoute": "/processu45tracking",
+        "trigger": {
+          "element": "<Link to=\"/processu45tracking\" aria-label=\"User profile\">\n          <Avatar className=\"h-9 w-9\">\n            <AvatarFallback className=\"bg-[#4a90e2] text-white\">{initial}</AvatarFallback>\n          </Avatar>\n        </Link>",
+          "line": 131,
+          "endLine": 135,
+          "column": 8,
+          "endColumn": 15,
+          "sourceFile": "src\\screens\\SelfServiceKit\\sections\\Navbar2Subsection\\Navbar2Subsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\SelfServiceKit\\sections\\Navbar2Subsection\\Navbar2Subsection.tsx:154:8-to-src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "source": "src\\screens\\SelfServiceKit\\SelfServiceKit.tsx",
+      "target": "src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "data": {
+        "viaRoute": "/checku45in-form",
+        "trigger": {
+          "element": "<Link to=\"/checku45in-form\">Sign up</Link>",
+          "line": 154,
+          "endLine": 154,
+          "column": 8,
+          "endColumn": 50,
+          "sourceFile": "src\\screens\\SelfServiceKit\\sections\\Navbar2Subsection\\Navbar2Subsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\screens\\SelfServiceKit\\sections\\Navbar2Subsection\\Navbar2Subsection.tsx:157:8-to-src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "source": "src\\screens\\SelfServiceKit\\SelfServiceKit.tsx",
+      "target": "src\\screens\\CheckInForm\\CheckInForm.tsx",
+      "data": {
+        "viaRoute": "/checku45in-form",
+        "trigger": {
+          "element": "<Link to=\"/checku45in-form\">Login</Link>",
+          "line": 157,
+          "endLine": 157,
+          "column": 8,
+          "endColumn": 48,
+          "sourceFile": "src\\screens\\SelfServiceKit\\sections\\Navbar2Subsection\\Navbar2Subsection.tsx"
+        }
+      }
+    },
+    {
+      "id": "src\\components\\FloatingAudioButton.tsx:7:4-to-src\\screens\\Audio\\Audio.tsx",
+      "source": "src\\screens\\HomeDesktop\\HomeDesktop.tsx",
+      "target": "src\\screens\\Audio\\Audio.tsx",
+      "data": {
+        "viaRoute": "/audio",
+        "trigger": {
+          "element": "<Link\n      to=\"/audio\"\n      aria-label=\"Open audio assistance\"\n      className=\"fixed bottom-6 right-6 w-14 h-14 rounded-full bg-[#4a90e2] text-white shadow-lg flex items-center justify-center transition-transform hover:scale-105 hover:bg-[#3a7bc8]\"\n    >\n      <HeadphonesIcon className=\"w-6 h-6\" />\n    </Link>",
+          "line": 7,
+          "endLine": 13,
+          "column": 4,
+          "endColumn": 11,
+          "sourceFile": "src\\components\\FloatingAudioButton.tsx"
+        }
+      }
+    }
+  ]
+}

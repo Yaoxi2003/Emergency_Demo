@@ -1,0 +1,103 @@
+module.exports = {
+  content: [
+    "./src/**/*.{html,js,ts,jsx,tsx}",
+    "app/**/*.{ts,tsx}",
+    "components/**/*.{ts,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        "blueblue-10": "var(--blueblue-10)",
+        "blueblue-70": "var(--blueblue-70)",
+        "cyancyan-60": "var(--cyancyan-60)",
+        "neutralgray-20": "var(--neutralgray-20)",
+        "neutralgray-50": "var(--neutralgray-50)",
+        neutralwhite: "var(--neutralwhite)",
+        border: "hsl(var(--border))",
+        input: "hsl(var(--input))",
+        ring: "hsl(var(--ring))",
+        background: "hsl(var(--background))",
+        foreground: "hsl(var(--foreground))",
+        primary: {
+          DEFAULT: "hsl(var(--primary))",
+          foreground: "hsl(var(--primary-foreground))",
+        },
+        secondary: {
+          DEFAULT: "hsl(var(--secondary))",
+          foreground: "hsl(var(--secondary-foreground))",
+        },
+        destructive: {
+          DEFAULT: "hsl(var(--destructive))",
+          foreground: "hsl(var(--destructive-foreground))",
+        },
+        muted: {
+          DEFAULT: "hsl(var(--muted))",
+          foreground: "hsl(var(--muted-foreground))",
+        },
+        accent: {
+          DEFAULT: "hsl(var(--accent))",
+          foreground: "hsl(var(--accent-foreground))",
+        },
+        popover: {
+          DEFAULT: "hsl(var(--popover))",
+          foreground: "hsl(var(--popover-foreground))",
+        },
+        card: {
+          DEFAULT: "hsl(var(--card))",
+          foreground: "hsl(var(--card-foreground))",
+        },
+      },
+      fontFamily: {
+        "heading-h1": "var(--heading-h1-font-family)",
+        "heading-h2": "var(--heading-h2-font-family)",
+        "heading-h3": "var(--heading-h3-font-family)",
+        "heading-h4": "var(--heading-h4-font-family)",
+        "heading-h5": "var(--heading-h5-font-family)",
+        "heading-h6": "var(--heading-h6-font-family)",
+        "heading-tagline": "var(--heading-tagline-font-family)",
+        "paragraph-medium": "var(--paragraph-medium-font-family)",
+        "paragraph-normal": "var(--paragraph-normal-font-family)",
+        "text-large-normal": "var(--text-large-normal-font-family)",
+        "text-large-semi-bold": "var(--text-large-semi-bold-font-family)",
+        "text-medium-normal": "var(--text-medium-normal-font-family)",
+        "text-regular-medium": "var(--text-regular-medium-font-family)",
+        "text-regular-normal": "var(--text-regular-normal-font-family)",
+        "text-small-link": "var(--text-small-link-font-family)",
+        "text-small-normal": "var(--text-small-normal-font-family)",
+        "text-small-semi-bold": "var(--text-small-semi-bold-font-family)",
+        sans: [
+          "ui-sans-serif",
+          "system-ui",
+          "sans-serif",
+          '"Apple Color Emoji"',
+          '"Segoe UI Emoji"',
+          '"Segoe UI Symbol"',
+          '"Noto Color Emoji"',
+        ],
+      },
+      boxShadow: { "inner-shadow-default": "var(--inner-shadow-default)" },
+      borderRadius: {
+        lg: "var(--radius)",
+        md: "calc(var(--radius) - 2px)",
+        sm: "calc(var(--radius) - 4px)",
+      },
+      keyframes: {
+        "accordion-down": {
+          from: { height: "0" },
+          to: { height: "var(--radix-accordion-content-height)" },
+        },
+        "accordion-up": {
+          from: { height: "var(--radix-accordion-content-height)" },
+          to: { height: "0" },
+        },
+      },
+      animation: {
+        "accordion-down": "accordion-down 0.2s ease-out",
+        "accordion-up": "accordion-up 0.2s ease-out",
+      },
+    },
+    container: { center: true, padding: "2rem", screens: { "2xl": "1400px" } },
+  },
+  plugins: [],
+  darkMode: ["class"],
+};
