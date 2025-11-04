@@ -20,7 +20,7 @@ export const FormSubsection = (): JSX.Element => {
 
   const [name, setName] = useState("");
   const [dob, setDob] = useState("");
-  const [gender, setGender] = useState<string | undefined>(undefined);
+  const [email, setEmail] = useState("");
   const [symptom, setSymptom] = useState("");
   const [duration, setDuration] = useState<string | undefined>(undefined);
   const [painLevel, setPainLevel] = useState<string | undefined>(undefined);
@@ -77,19 +77,18 @@ export const FormSubsection = (): JSX.Element => {
           </div>
 
           <div className="flex flex-col w-full items-start gap-2 translate-y-[-1rem] animate-fade-in opacity-0 [--animation-delay:200ms]">
-            <Label htmlFor="gender" className="font-paragraph-medium text-[#111b2b]">
-              Gender
+            <Label htmlFor="email" className="font-paragraph-medium text-[#111b2b]">
+              Email
             </Label>
-            <Select value={gender} onValueChange={setGender}>
-              <SelectTrigger id="gender" className="w-full bg-white rounded-md border border-solid border-[#cfd9e0] px-3 py-2.5 h-auto">
-                <SelectValue placeholder="Select gender" />
-              </SelectTrigger>
-              <SelectContent>
-                <SelectItem value="Male">Male</SelectItem>
-                <SelectItem value="Female">Female</SelectItem>
-                <SelectItem value="Prefer not to say">Prefer not to say</SelectItem>
-              </SelectContent>
-            </Select>
+            <Input
+              id="email"
+              type="email"
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              required
+              placeholder="you@example.com"
+              className="w-full bg-white rounded-md border border-solid border-[#cfd9e0] px-3 py-2.5"
+            />
           </div>
 
           <div className="flex flex-col w-full items-start gap-2 translate-y-[-1rem] animate-fade-in opacity-0 [--animation-delay:300ms]">
